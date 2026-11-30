@@ -1,7 +1,7 @@
 import time
 import tkinter as tk
 
-from mathp import calculate
+from mathp import calculate, changeArith
 
 root = tk.Tk()
 
@@ -16,14 +16,13 @@ secondNumber = tk.Entry(root)
 firstNumber.pack(pady=10)
 secondNumber.pack(pady=10)
 
-
-
-btnAdd = tk.Button(root, text="+", height=5, width=10)
-btnSub = tk.Button(root, text="-", height=5, width=10)
-btnMul = tk.Button(root, text="x", height=5, width=10)
-btnDiv = tk.Button(root, text="÷", height=5, width=10)
+btnAdd = tk.Button(root, text="+", height=5, width=10, command=lambda: changeArith(1))
+btnSub = tk.Button(root, text="-", height=5, width=10, command=lambda: changeArith(2))
+btnMul = tk.Button(root, text="x", height=5, width=10, command=lambda: changeArith(3))
+btnDiv = tk.Button(root, text="÷", height=5, width=10, command=lambda: changeArith(4))
 
 btn = tk.Button(root, text="Calculate", command=lambda: calculate(firstNumber, secondNumber))
+
 btnAdd.place(x=0, y=100)
 btnSub.place(x=140, y=100)
 btnMul.place(x=280, y=100)
