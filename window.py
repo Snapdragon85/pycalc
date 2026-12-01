@@ -9,17 +9,20 @@ def update_text():
 def thebigone():
     calculate(firstNumber, secondNumber)
     update_text()
+def only_numbers(new_value):
+  return new_value == "" or new_value.isdigit()
 
 root = tk.Tk()
 
+vcmd = (root.register(only_numbers), "%P")
 
 root.title("PyCalc")
 root.geometry("500x500")
 root.maxsize(500,500)
 root.minsize(500,500)
 
-firstNumber = tk.Entry(root)
-secondNumber = tk.Entry(root)
+firstNumber = tk.Entry(root, validate="key", validatecommand=vcmd)
+secondNumber = tk.Entry(root, validate="key", validatecommand=vcmd)
 
 firstNumber.pack(pady=10)
 secondNumber.pack(pady=10)
