@@ -16,17 +16,14 @@ def calculate(firstNumber, secondNumber):
         print("Adding")
         answer = aValue + bValue
         time.sleep(2)
-        print(answer)
     elif arith == 2:
         print("Subtracting")
         answer = aValue - bValue
         time.sleep(2)
-        print(answer)
     elif arith == 3:
         print("Multiplying")
         answer = aValue * bValue
         time.sleep(2)
-        print(answer)
     elif arith == 4:
         print("Dividing")
         if bValue == 0:
@@ -34,4 +31,3 @@ def calculate(firstNumber, secondNumber):
             return 0
         answer = aValue / bValue
         time.sleep(2)
-        print(answer)

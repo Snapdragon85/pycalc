@@ -1,16 +1,17 @@
 import tkinter as tk
 
+import mathp
 from mathp import calculate, changeArith
-from mathp import answer
 
-def update_text(whatever):
-    responce.config(text=whatever)
+def update_text():
+    responce.config(text=mathp.answer)
 
 def thebigone():
     calculate(firstNumber, secondNumber)
-    update_text(answer)
+    update_text()
 
 root = tk.Tk()
+
 
 root.title("PyCalc")
 root.geometry("500x500")
