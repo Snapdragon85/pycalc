@@ -9,8 +9,15 @@ def update_text():
 def thebigone():
     calculate(firstNumber, secondNumber)
     update_text()
+
 def only_numbers(new_value):
-  return new_value == "" or new_value.isdigit()
+    if new_value in ("", "-", "."):
+        return True
+    try:
+        float(new_value)
+        return True
+    except ValueError:
+        return False
 
 root = tk.Tk()
 

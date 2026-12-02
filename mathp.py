@@ -10,8 +10,8 @@ def changeArith(math):
 def calculate(firstNumber, secondNumber):
     global arith
     global answer
-    aValue = int(firstNumber.get())
-    bValue = int(secondNumber.get())
+    aValue = float(firstNumber.get())
+    bValue = float(secondNumber.get())
     if arith == 1:
         print("Adding")
         answer = aValue + bValue
